@@ -1,20 +1,20 @@
 {
   "result": 0,
-  "versionCode": 165,
-  "versionName": "2.4.2",
-  "fileSize": 16569205,
-  "time": 1792484912,
-  "message": "1. 集合新增字母排序，新增小窗打开集合内项目\n2. 自定义页新增分组全选功能，便于整组移动或删除\n3. 批量导入应用(添加活动-右上角菜单)功能优化，可选是否显示系统应用，新增全选，保存时可指定分组\n4. 布局范围分析功能优化，不显示状态栏区域，避免部分机型悬浮窗不能拓展到状态栏造成的位置偏移",
+  "versionCode": 170,
+  "versionName": "2.4.3",
+  "fileSize": 16643239,
+  "time": 1795848648,
+  "message": "1. 颜色选择器可输入颜色代码\n2. 新增打包apk功能\n3. 集合新增显示“经常打开”\n4. 新增打开次数统计",
   "urls": [{
-    "url": "https://gh-proxy.org/https://github.com/g19980115/Warehouse/raw/master/QuickShort/apk/quick_v242_sign.apk",
+    "url": "https://gh-proxy.org/https://github.com/g19980115/Warehouse/raw/master/QuickShort/apk/quick_v243_sign.apk",
     "title": "gh-proxy(Github加速)"
   },
     {
-      "url": "https://quickshort.pages.dev/QuickShort/apk/quick_v242_sign.apk",
+      "url": "https://quickshort.pages.dev/QuickShort/apk/quick_v243_sign.apk",
       "title": "CloudFlare(江苏不可用)"
     },
     {
-      "url": "https://github.com/g19980115/Warehouse/raw/master/QuickShort/apk/quick_v242_sign.apk",
+      "url": "https://github.com/g19980115/Warehouse/raw/master/QuickShort/apk/quick_v243_sign.apk",
       "title": "Github直链",
       "jumpWeb": false
     }
