@@ -1,20 +1,20 @@
 {
   "result": 0,
-  "versionCode": 170,
-  "versionName": "2.4.3",
-  "fileSize": 16643239,
-  "time": 1795848648,
-  "message": "1. 颜色选择器可输入颜色代码\n2. 新增打包apk功能\n3. 集合新增显示“经常打开”\n4. 新增打开次数统计",
+  "versionCode": 171,
+  "versionName": "2.4.4",
+  "fileSize": 13899936,
+  "time": 1796812570,
+  "message": "1. 开放接口新增通知接口\n2. 文字图标文字上限提高到30字符\n3. 界面设置新增优先展示底部内容",
   "urls": [{
-    "url": "https://gh-proxy.org/https://github.com/g19980115/Warehouse/raw/master/QuickShort/apk/quick_v243_sign.apk",
+    "url": "https://gh-proxy.org/https://github.com/g19980115/Warehouse/raw/master/QuickShort/apk/quick_v244_sign.apk",
     "title": "gh-proxy(Github加速)"
   },
     {
-      "url": "https://quickshort.pages.dev/QuickShort/apk/quick_v243_sign.apk",
+      "url": "https://quickshort.pages.dev/QuickShort/apk/quick_v244_sign.apk",
       "title": "CloudFlare(江苏不可用)"
     },
     {
-      "url": "https://github.com/g19980115/Warehouse/raw/master/QuickShort/apk/quick_v243_sign.apk",
+      "url": "https://github.com/g19980115/Warehouse/raw/master/QuickShort/apk/quick_v244_sign.apk",
       "title": "Github直链",
       "jumpWeb": false
     }
